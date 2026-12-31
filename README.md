@@ -1,5 +1,15 @@
 <p align="center">
-  <img src="docs/readme/banner.png" alt="Wild OS Mobile: a lock screen and a home screen on two phones" width="100%">
+  <img src="docs/readme/banner.png" alt="Wild OS Mobile: a lock screen and a home screen on two phones" width="100%"></p>
+
+Got the link from https://www.youtube.com/watch?v=_-lwJFk5t1w
+made the fork to have a look.
+
+Go to  the original repo if you want to use it.
+
+
+
+
+
 </p>
 
 <p align="center">
@@ -8,9 +18,6 @@
   <a href="https://github.com/wildorigins/wildos-mobile/releases">Releases</a> ·
   <a href="docs/">Docs</a> ·
   <a href="https://github.com/wildorigins/wildos">Wild OS for PCs</a>
-</p>
-
-Got the link from https://www.youtube.com/watch?v=_-lwJFk5t1w
 
 </p>
 # Wild OS Mobile
