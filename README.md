@@ -10,6 +10,9 @@
   <a href="https://github.com/wildorigins/wildos">Wild OS for PCs</a>
 </p>
 
+Got the link from https://www.youtube.com/watch?v=_-lwJFk5t1w
+
+</p>
 # Wild OS Mobile
 
 A private, touch-first Linux phone system from the makers of
